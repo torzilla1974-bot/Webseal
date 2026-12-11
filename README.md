@@ -8,5 +8,5 @@ A lightweight android app for favorite websites-bookmarks
 - **Easy Cleanup:** Press and hold any saved link to delete it from your list.
 
 ## How to Install (Android)
-1. Download the latest **`app-debug.apk`** (or `Webseal.apk`) file onto your Android phone or tablet.
-2. Open the downloaded file in your **File Manager**, allow installation from unknown sources if prompted, and tap **Install**.
+1. Download the latest Webseal.apk file onto your Android phone or tablet.
+2. Open the downloaded file in your File Manager, allow installation from unknown sources if prompted, and tap Install.
